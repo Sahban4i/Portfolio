@@ -1,4 +1,5 @@
 import "./App.css";
+import heroPortrait from "./assets/IMG_20250904_002842_013.webp";
 
 const projects = [
   {
@@ -108,6 +109,9 @@ function App() {
             </div>
           </div>
           <div className="hero-card">
+            <div className="hero-photo">
+              <img src={heroPortrait} alt="Muhammad Sahban" loading="lazy" />
+            </div>
             <p className="card-title">Currently</p>
             <h3>Open for select freelance</h3>
             <p className="card-body">
