@@ -39,7 +39,7 @@ const experience = [
   {
     role: "Computer Science Student",
     company: "FAST NUCES Peshawar",
-    period: "2022 - Present",
+    period: "2023 - Present",
     summary: "Building a strong base in data structures, DBMS, and software engineering while contributing to class study groups.",
   },
   {
