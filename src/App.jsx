@@ -45,7 +45,7 @@ const experience = [
   {
     role: "MERN Stack Learner",
     company: "Self-led projects",
-    period: "2024 - Present",
+    period: "2025 - Present",
     summary: "Prototyping end-to-end JavaScript apps with Express APIs, MongoDB models, and React frontends to prepare for my first role.",
   },
 ];
